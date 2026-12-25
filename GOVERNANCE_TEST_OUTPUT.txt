@@ -1,0 +1,36 @@
+﻿python : test_all_reports_exist (test_repository_integrity.TestDocumentationConsistency.test_all_reports_exist) ... ok
+At line:44 char:8
++ $gov = python -I -m unittest discover -s tests -p "test_repository_in ...
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_all_report...s_exist) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_reports_list_seven_modified_files 
+(test_repository_integrity.TestDocumentationConsistency.test_reports_list_seven_modified_files) ... ok
+test_reports_reference_correct_original_count 
+(test_repository_integrity.TestDocumentationConsistency.test_reports_reference_correct_original_count) ... ok
+test_all_json_files_valid (test_repository_integrity.TestJsonValidity.test_all_json_files_valid) ... ok
+test_all_checksums_match (test_repository_integrity.TestManifestConsistency.test_all_checksums_match) ... ok
+test_manifest_excludes_itself (test_repository_integrity.TestManifestConsistency.test_manifest_excludes_itself) ... ok
+test_manifest_exists (test_repository_integrity.TestManifestConsistency.test_manifest_exists) ... ok
+test_no_duplicate_entries (test_repository_integrity.TestManifestConsistency.test_no_duplicate_entries) ... ok
+test_no_extra_entries (test_repository_integrity.TestManifestConsistency.test_no_extra_entries) ... ok
+test_no_invalid_paths (test_repository_integrity.TestManifestConsistency.test_no_invalid_paths) ... ok
+test_no_missing_entries (test_repository_integrity.TestManifestConsistency.test_no_missing_entries) ... ok
+test_no_unexpected_empty_files (test_repository_integrity.TestNoEmptyFiles.test_no_unexpected_empty_files) ... ok
+test_baseline_available (test_repository_integrity.TestOriginalFilePreservation.test_baseline_available) ... ok
+test_known_modified_count (test_repository_integrity.TestOriginalFilePreservation.test_known_modified_count) ... ok
+test_modified_files_are_known (test_repository_integrity.TestOriginalFilePreservation.test_modified_files_are_known) 
+... ok
+test_no_deleted_files (test_repository_integrity.TestOriginalFilePreservation.test_no_deleted_files) ... ok
+test_no_emptied_files (test_repository_integrity.TestOriginalFilePreservation.test_no_emptied_files) ... ok
+test_no_private_keys_in_governance_output 
+(test_repository_integrity.TestSensitiveInformationDetection.test_no_private_keys_in_governance_output) ... ok
+test_no_private_keys_in_reports 
+(test_repository_integrity.TestSensitiveInformationDetection.test_no_private_keys_in_reports) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.230s
+
+OK
+

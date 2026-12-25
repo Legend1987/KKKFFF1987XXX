@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <title>KARKEN — PS5 14.00 · Galberik 2.0</title>
+    <style>
+      html, body { height: 100%; margin: 0; }
+      [hidden] { display: none !important; }
+
+      /* === KARKEN Gold Override — post-jailbreak launcher === */
+      body.dk-active { background: #0a0a06 !important; color: #e8d8b0 !important; }
+      body.dk-active:before { background: linear-gradient(#0a080055, transparent), url("assets/kraken-payload-bg.jpg") center/100% 100% no-repeat !important; filter: sepia(0.6) hue-rotate(-10deg) brightness(0.4) !important; }
+      body.dk-active :root, #dk-app { --dk-ice: #d4a44c !important; --dk-gold: #e8c06a !important; --dk-cream: #f5e6c8 !important; --dk-line: #2a2008 !important; --dk-dim: #8a7a50 !important; --dk-mint: #34d399 !important; }
+      #dk-app { color: #e8d8b0 !important; }
+      #dk-app .dk-header { background: #0a0806f5 !important; border-color: #2a2008 !important; }
+      #dk-app .dk-brand { color: #f5e6c8 !important; }
+      #dk-app .dk-brand svg { color: #d4a44c !important; }
+      #dk-app .dk-small { color: #8a7a50 !important; }
+      #dk-app .dk-small:before { background: #e8c06a !important; box-shadow: 0 0 10px #d4a44c80 !important; }
+      #dk-app .dk-launch { border-color: #4a3a18 !important; color: #d4a44c !important; }
+      #dk-app .dk-hero { background-color: #0a0806 !important; border-color: #3a2a10 !important; filter: sepia(0.5) hue-rotate(-10deg) brightness(0.5) !important; }
+      #dk-app .dk-tabs { border-color: #2a2008 !important; }
+      #dk-app .dk-tabs [aria-pressed="true"] { color: #e8c06a !important; }
+      #dk-app .dk-tabs b { background: #1a1508 !important; color: #b0a070 !important; }
+      #dk-app .dk-tabs [aria-pressed="true"] b { background: #2a2008 !important; color: #e8c06a !important; }
+      #dk-app h1 { color: #f5e6c8 !important; }
+      #dk-app h1 span { color: #d4a44c !important; }
+      #dk-app h2 { color: #f5e6c8 !important; }
+      #dk-app article { background: linear-gradient(110deg, #12100afa, #0a0806fa 74%) !important; border-color: #2a2008 !important; }
+      #dk-app article:hover, #dk-app article:focus-within { border-color: #6a5020 !important; }
+      #dk-app .dk-symbol { border-color: #3a2a10 !important; background: #1a1508 !important; color: #d4a44c !important; }
+      #dk-app .dk-search { background: #0a0806f2 !important; border-color: #3a2a10 !important; color: #8a7a50 !important; }
+      #dk-app .dk-views { background: #0a0806f2 !important; border-color: #3a2a10 !important; }
+      #dk-app .dk-views [aria-pressed="true"] { background: #1a1508 !important; color: #d4a44c !important; }
+      #dk-app .dk-icon-btn { border-color: rgba(232, 192, 106, 0.55) !important; color: #e8c06a !important; }
+      #dk-app .dk-btn { border-color: #3a2a10 !important; color: #d4a44c !important; }
+      #dk-app .dk-btn.dk-run { background: linear-gradient(180deg, #8a6a2a 0%, #4a3a18 100%) !important; border-color: #d4a44c !important; color: #f5e6c8 !important; }
+      #dk-app .dk-btn.dk-install { background: linear-gradient(180deg, #8a6a2a 0%, #5a4420 100%) !important; border-color: rgba(232, 192, 106, 0.75) !important; color: #f5e6c8 !important; }
+      #dk-app .dk-btn.dk-update { background: linear-gradient(180deg, #6a5020 0%, #3a2a10 100%) !important; border-color: rgba(212, 164, 76, 0.7) !important; color: #f5e6c8 !important; }
+      #dk-app .dk-btn.dk-versions { background: rgba(10, 8, 6, 0.85) !important; border-color: #3a2a10 !important; color: #d0b880 !important; }
+      #dk-app .dk-notice { border-color: #3a2a10 !important; background: rgba(10, 8, 6, 0.92) !important; color: #d0c8a0 !important; }
+      #dk-app .dk-progress-track { background: #1a1508 !important; border-color: #2a2008 !important; }
+      #dk-app .dk-progress-bar { background: linear-gradient(90deg, #6a5020, #d4a44c 62%, #e8c06a) !important; }
+      #dk-app .dk-modal-panel { border-color: #3a2a10 !important; background: #0a0806 !important; }
+      #dk-app .dk-modal-head h2 { color: #e8c06a !important; }
+      #dk-app .dk-modal-close { border-color: #3a2a10 !important; background: rgba(10, 8, 6, 0.85) !important; }
+      #dk-app .dk-extra { border-color: #2a2008 !important; background: #06060455 !important; color: #b0a070 !important; }
+      #dk-app .dk-output { border-color: #2a2008 !important; background: #060604 !important; color: #a09060 !important; }
+      #dk-app .dk-footer { color: #8a7a50 !important; }
+      #dk-app .dk-footer:before, #dk-app .dk-footer:after { background: #2a2008 !important; }
+      #dk-app .dk-primary { background: #e8c06a !important; color: #0a0806 !important; }
+      #dk-app .dk-primary:hover { background: #f5e6c8 !important; }
+      #dk-app #dk-empty { background: #0a0806f5 !important; border-color: #2a2008 !important; }
+      #dk-app .dk-launcher-card { background: linear-gradient(110deg, #12100afa, #0a0806fa 74%) !important; border-color: #2a2008 !important; }
+      #dk-app #status { color: #d0c8a0 !important; }
+      #dk-app #status.ok { color: #34d399 !important; }
+      #dk-app #status.err { color: #f87171 !important; }
+      #dk-app #status.busy { color: #e8c06a !important; }
+      #dk-app #status.busy::before { border-color: #3a2a10 !important; border-top-color: #d4a44c !important; }
+      #dk-app #actions button { border-color: #6a5020 !important; background: linear-gradient(180deg, #8a6a2a, #4a3a18) !important; color: #f5e6c8 !important; }
+      #dk-app #actions button:hover:not(:disabled) { background: linear-gradient(180deg, #a07a30, #5a4420) !important; }
+      #dk-app #actions button:focus { outline-color: #e8c06a !important; }
+      #dk-app #btn-hen { border-color: rgba(232, 192, 106, 0.7) !important; background: linear-gradient(180deg, #8a6a2a, #5a4420) !important; color: #f5e6c8 !important; }
+      #dk-app #console { border-color: #2a2008 !important; background: #060604 !important; color: #a09060 !important; }
+      #dk-app button:hover { color: #d4a44c !important; background: #1a1508 !important; }
+      #dk-app button:focus, #dk-app input:focus { outline-color: #e8c06a !important; }
+      #dk-app .dk-tag { color: #d4a44c !important; }
+      #dk-app .dk-info p { color: #a09878 !important; }
+      #dk-app .dk-version { color: #8a7a50 !important; }
+      #dk-app .dk-version-row { border-color: #3a2a10 !important; background: rgba(10, 8, 6, 0.82) !important; }
+      #dk-app .dk-version-row strong { color: #e8d8b0 !important; }
+      #dk-app .dk-version-meta { color: #8a7a50 !important; }
+      #dk-app #inkjet-progress { background: #1a1508 !important; }
+      #dk-app #inkjet-progress::after { background: linear-gradient(90deg, #4a3a18, #d4a44c) !important; }
+      /* === end KARKEN Gold Override === */
+
+      body:not(.dk-active) {
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 100%;
+        padding: 28px 4vw 16px;
+        overflow: hidden;
+        background: #0a0a08;
+        color: #d4a44c;
+        font: 14px 'Courier New', monospace;
+      }
+
+      body:not(.dk-active) * { box-sizing: border-box; }
+
+      body:not(.dk-active) #inkjet {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 800px;
+        padding: 0 5% 16px;
+        text-align: center;
+      }
+
+      body:not(.dk-active) .brand {
+        font-size: 32px;
+        font-weight: bold;
+        color: #e8c06a;
+        letter-spacing: 3px;
+        margin-bottom: 2px;
+      }
+
+      body:not(.dk-active) .sub {
+        font-size: 10px;
+        color: #3d2e10;
+        letter-spacing: 5px;
+        margin: 0 0 18px;
+      }
+
+      body:not(.dk-active) #pct {
+        font-size: 48px;
+        font-weight: bold;
+        color: #e8c06a;
+      }
+
+      body:not(.dk-active) #pct-label {
+        font-size: 10px;
+        color: #3d2e10;
+        letter-spacing: 2px;
+        margin-bottom: 10px;
+      }
+
+      body:not(.dk-active) .bar {
+        height: 3px;
+        background: #1a1508;
+        margin-bottom: 10px;
+        border-radius: 1px;
+      }
+
+      body:not(.dk-active) #bar-fill {
+        height: 100%;
+        width: 0%;
+        background: #d4a44c;
+        border-radius: 1px;
+        transition: width 0.4s;
+      }
+
+      body:not(.dk-active) .stages {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 14px;
+        font-size: 8px;
+        letter-spacing: 1px;
+      }
+
+      body:not(.dk-active) .st { color: #2a2008; }
+      body:not(.dk-active) .st.done { color: #b08830; }
+      body:not(.dk-active) .st.active { color: #e8c06a; }
+
+      body:not(.dk-active) #status {
+        margin: 0;
+        padding: 8px 0;
+        min-height: 1.2em;
+        font-size: 12px;
+        color: #8a6a2a;
+      }
+
+      body:not(.dk-active) #status.busy { color: #d4a44c; }
+      body:not(.dk-active) #status.err { color: #f87171; }
+      body:not(.dk-active) #status.ok { color: #34d399; }
+
+      body:not(.dk-active) #actions {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin: 6px 0;
+      }
+
+      body:not(.dk-active) #actions button,
+      body:not(.dk-active) #payloads button {
+        cursor: pointer;
+        font-family: 'Courier New', monospace;
+      }
+
+      body:not(.dk-active) #actions button {
+        margin: 4px;
+        padding: 10px 44px;
+        border: 1px solid #d4a44c;
+        background: none;
+        color: #d4a44c;
+        font-size: 16px;
+        letter-spacing: 3px;
+        border-radius: 0;
+      }
+
+      body:not(.dk-active) #actions #btn-hen:enabled {
+        border-color: #34d399;
+        color: #34d399;
+      }
+
+      body:not(.dk-active) #actions button:enabled:hover,
+      body:not(.dk-active) #payloads button:enabled:hover {
+        filter: brightness(1.2);
+      }
+
+      body:not(.dk-active) #actions button:disabled,
+      body:not(.dk-active) #payloads button:disabled {
+        border-color: #1a1508;
+        color: #3d2e10;
+        cursor: default;
+      }
+
+      body:not(.dk-active) #actions button:focus,
+      body:not(.dk-active) #payloads button:focus {
+        outline: 2px solid #d4a44c;
+        outline-offset: 2px;
+      }
+
+      body:not(.dk-active) #payloads {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin: 10px 0 0;
+      }
+
+      body:not(.dk-active) #payloads button {
+        padding: 8px 20px;
+        border: 1px solid #3d2e10;
+        background: none;
+        color: #8a6a2a;
+        font-size: 14px;
+      }
+
+      body:not(.dk-active) #console {
+        position: relative;
+        width: 100%;
+        max-width: 800px;
+        flex: 1 1 0;
+        min-height: 100px;
+        margin: 0;
+        padding: 12px 5%;
+        overflow: auto;
+        background: #060604;
+        border: 1px solid #1a1508;
+        color: #6a5020;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        font: 11px/1.65 'Courier New', monospace;
+        border-radius: 2px;
+      }
+
+      @media (max-width: 700px) {
+        body:not(.dk-active) {
+          height: auto;
+          min-height: 100%;
+          padding: 16px 3%;
+          overflow: auto;
+        }
+        body:not(.dk-active) .brand { font-size: 24px; }
+        body:not(.dk-active) #pct { font-size: 36px; }
+        body:not(.dk-active) #status { font-size: 11px; }
+        body:not(.dk-active) #actions button {
+          min-width: 0;
+          width: 85%;
+        }
+        body:not(.dk-active) #console {
+          flex: 0 0 auto;
+          height: 184px;
+          min-height: 184px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="inkjet">
+      <div class="brand">KARKEN</div>
+      <div class="sub">PS5 14.00 · GALBERIK 2.0</div>
+      <div id="pct">0%</div>
+      <div id="pct-label">READY</div>
+      <div class="bar"><div id="bar-fill"></div></div>
+      <div class="stages">
+        <span class="st">INIT</span>
+        <span class="st">WEBKIT</span>
+        <span class="st">DISCOVER</span>
+        <span class="st">SCAN</span>
+        <span class="st">KERNEL</span>
+        <span class="st">REMAP</span>
+        <span class="st">PAYLOAD</span>
+        <span class="st">DONE</span>
+      </div>
+      <div id="status">Press Jailbreak to start.</div>
+      <div id="actions">
+        <button id="btn-jailbreak" type="button" autofocus>JAILBREAK</button>
+        <button id="btn-hen" type="button" hidden disabled>Load HEN</button>
+      </div>
+      <div id="payloads" hidden></div>
+    </div>
+    <pre id="console"></pre>
+    <script>
+      window.PAIR_VARIANT = '1700';
+      if (typeof window.POC_SCRIPT !== 'string' || !window.POC_SCRIPT) window.POC_SCRIPT = 'payload.probe757.js';
+      window.APNG_PROBE = false;
+      window.APNG_GROOM = false;
+      window.INKJET_UI = true;
+      (function () {
+        var q = new URLSearchParams(window.location.search);
+        if (typeof window.AUTO_JAILBREAK === 'undefined') {
+          window.AUTO_JAILBREAK = q.get('auto') === '1';
+        }
+        if (typeof window.HEN_AUTO_LOAD === 'undefined') {
+          window.HEN_AUTO_LOAD = q.get('auto_hen') === '1' || q.get('auto') === '1';
+        }
+      })();
+    </script>
+    <script>
+      (function () {
+        var st = document.querySelectorAll('.st');
+        var pe = document.getElementById('pct');
+        var lb = document.getElementById('pct-label');
+        var bf = document.getElementById('bar-fill');
+        var cn = document.getElementById('console');
+        var ph = -1, ll = 0;
+        var nm = ['INIT','WEBKIT','DISCOVER','SCAN','KERNEL','REMAP','PAYLOAD','DONE'];
+        var kw = ['galberik','Module base','discover','scan','tail','walk','CODEEXEC','rootFinal'];
+        function up(x) {
+          if (x <= ph) return;
+          ph = x;
+          var p = Math.round((x + 1) / 8 * 100);
+          pe.textContent = p + '%';
+          lb.textContent = nm[x];
+          bf.style.width = p + '%';
+          for (var i = 0; i < st.length; i++)
+            st[i].className = 'st' + (i < x ? ' done' : i === x ? ' active' : '');
+        }
+        new MutationObserver(function () {
+          var t = cn.textContent;
+          if (t.length <= ll) return;
+          var n = t.substring(ll);
+          ll = t.length;
+          for (var i = kw.length - 1; i > ph; i--)
+            if (n.indexOf(kw[i]) !== -1) { up(i); break; }
+        }).observe(cn, { childList: true, characterData: true, subtree: true });
+        var b = document.getElementById('btn-jailbreak');
+        if (b) b.addEventListener('click', function () { if (ph < 0) up(0); });
+      })();
+    </script>
+    <script>
+      if (window.APNG_PROBE) {
+        window.location.replace(window.APNG_GROOM ? 'probe_apng_groom.html' : 'probe_apng_rgb.html');
+      } else {
+        (function () {
+          var s = document.createElement('script');
+          s.src = 'src/main.js?v=' + Date.now();
+          s.async = false;
+          document.body.appendChild(s);
+        })();
+      }
+    </script>
+  </body>
+</html>

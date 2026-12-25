@@ -1,0 +1,1 @@
+python host.py --ip 192.168.130.153 --ps5 192.168.130.24 --auto-jailbreak --auto-hen-on-success
